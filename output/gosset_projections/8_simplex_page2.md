@@ -77,3 +77,5 @@ In the captions, "balls" means distinct 3D ball positions after projection.
  <vzome-viewer src="8_simplex/8_simplex_N7_9f0f7cba98646877.vZome" progress="true"></vzome-viewer>
  <figcaption>8-simplex (A8) Cs-symmetric projection - 7 balls, variant b</figcaption>
 </figure>
+
+[Page 1](8_simplex.md) · **Page 2** · [Page 3](8_simplex_page3.md) · [Page 4](8_simplex_page4.md) · [Page 5](8_simplex_page5.md) · [Page 6](8_simplex_page6.md)

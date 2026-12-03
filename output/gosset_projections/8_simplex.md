@@ -77,3 +77,5 @@ In the captions, "balls" means distinct 3D ball positions after projection.
  <vzome-viewer src="8_simplex/8_simplex_N6_a5925869a60cef9c.vZome" progress="true"></vzome-viewer>
  <figcaption>8-simplex (A8) D2d-symmetric projection - 6 balls</figcaption>
 </figure>
+
+**Page 1** · [Page 2](8_simplex_page2.md) · [Page 3](8_simplex_page3.md) · [Page 4](8_simplex_page4.md) · [Page 5](8_simplex_page5.md) · [Page 6](8_simplex_page6.md)

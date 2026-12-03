@@ -209,6 +209,7 @@ def viewer_pages(shape, records, root):
                 f'{"" if record["fully_buildable"] else " (direction-zomeable)"}</figcaption>',
                 '</figure>', "",
             ])
+        lines.extend([nav, ""])
         (root / f"{slug}.md").write_text("\n".join(lines), encoding="utf-8")
 
 

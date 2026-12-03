@@ -20,7 +20,7 @@ Gosset-family polytopes and related root-system polytopes.
 | `2_31` | E7 | 7 | 5 | [3D viewer ->](https://nanma80.github.io/zomeable-4polytopes/output/gosset_projections/2_31.html) |
 | `1_32` | E7 | 7 | 5 | [3D viewer ->](https://nanma80.github.io/zomeable-4polytopes/output/gosset_projections/1_32.html) |
 | 8-orthoplex (`5_11`) | D8 | 8 | 18 | [page 1 ->](https://nanma80.github.io/zomeable-4polytopes/output/gosset_projections/5_11.html) / [page 2 ->](https://nanma80.github.io/zomeable-4polytopes/output/gosset_projections/5_11_page2.html) |
-| 8-demicube (`1_51`) | D8 | 8 | 32 | [3D viewer ->](https://nanma80.github.io/zomeable-4polytopes/output/gosset_projections/1_51.html) |
+| 8-demicube (`1_51`) | D8 | 8 | 32 | [page 1 ->](https://nanma80.github.io/zomeable-4polytopes/output/gosset_projections/1_51.html) / [page 2 ->](https://nanma80.github.io/zomeable-4polytopes/output/gosset_projections/1_51_page2.html) / [page 3 ->](https://nanma80.github.io/zomeable-4polytopes/output/gosset_projections/1_51_page3.html) / [page 4 ->](https://nanma80.github.io/zomeable-4polytopes/output/gosset_projections/1_51_page4.html) |
 | `4_21` | E8 | 8 | 3 | [3D viewer ->](https://nanma80.github.io/zomeable-4polytopes/output/gosset_projections/4_21.html) |
 | `2_41` | E8 | 8 | 3 | [3D viewer ->](https://nanma80.github.io/zomeable-4polytopes/output/gosset_projections/2_41.html) |
 | `1_42` | E8 | 8 | 3 | [3D viewer ->](https://nanma80.github.io/zomeable-4polytopes/output/gosset_projections/1_42.html) |

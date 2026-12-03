@@ -21,7 +21,7 @@ This page used to contain all embedded viewers.  It is now an index so bookmarke
 | `2_31` | 5 | [3D viewer ->](2_31.md) |
 | `1_32` | 5 | [3D viewer ->](1_32.md) |
 | 8-orthoplex (`5_11`) | 18 | [page 1 ->](5_11.md) / [page 2 ->](5_11_page2.md) |
-| 8-demicube (`1_51`) | 32 | [3D viewer ->](1_51.md) |
+| 8-demicube (`1_51`) | 32 | [page 1 ->](1_51.md) / [page 2 ->](1_51_page2.md) / [page 3 ->](1_51_page3.md) / [page 4 ->](1_51_page4.md) |
 | `4_21` | 3 | [3D viewer ->](4_21.md) |
 | `2_41` | 3 | [3D viewer ->](2_41.md) |
 | `1_42` | 3 | [3D viewer ->](1_42.md) |
