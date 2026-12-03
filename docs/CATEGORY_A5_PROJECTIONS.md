@@ -1,9 +1,11 @@
-# A5 simplex family orthographic projections
+# Simplex orthographic projections
 
-This is a related non-4D collection hosted in the same repository for
-convenience and shared tooling.  These models are not part of the 4-polytope
-category taxonomy; they are strict orthographic zomeable projections of the
-**A5 (5-simplex) uniform family** of 5-polytopes.
+Strict orthographic zomeable projections of higher-dimensional simplices and
+their uniform relatives.
+
+## 5-simplex family (A5)
+
+This section covers all 19 uniform Wythoff polytopes of the 5-simplex family.
 
 | Source polytope | Ringed nodes | Zomeable projections | Viewer |
 |---|---:|---:|---|
@@ -50,3 +52,18 @@ struts.
 
 See [`A5_PROJECTIONS.md`](A5_PROJECTIONS.md) for the sweep method and the
 symmetry/buildability audit.
+
+## Regular 8-simplex (A8)
+
+The regular 8-simplex has 42 distinct projections in the catalogue. Of these,
+41 pass the standard or doubled strut audit, and one is direction-zomeable.
+
+[Page 1](../output/gosset_projections/8_simplex.html) ·
+[Page 2](../output/gosset_projections/8_simplex_page2.html) ·
+[Page 3](../output/gosset_projections/8_simplex_page3.html) ·
+[Page 4](../output/gosset_projections/8_simplex_page4.html) ·
+[Page 5](../output/gosset_projections/8_simplex_page5.html) ·
+[Page 6](../output/gosset_projections/8_simplex_page6.html)
+
+See the [sweep methodology](GOSSET_PROJECTIONS.md#8-demicube-and-8-simplex)
+and [model manifest](../output/gosset_projections/8_simplex/manifest.json).

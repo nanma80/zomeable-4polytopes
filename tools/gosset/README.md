@@ -37,6 +37,12 @@ Useful entry points:
 - `zphi_column_postprocess.py` — compare sweep JSON output against curated
   `.vZome` files.
 - `zphi_full_dedup.py` — full Euclidean point-cloud dedup.
+- `sweep_dimension8.py` — standalone 8-demicube (`1_51`) and regular
+  8-simplex (`8_simplex`) sweeps. Pass the source slug and `--R`.
+  The demicube run also records 8-orthoplex signatures from the shared
+  D8 column tuples.
+- `emit_dimension8.py` — audit and emit the models, manifests, and paginated
+  viewer pages from the completed sweep JSON files for one source.
 - `zphi_r3_leaf_estimator.py` — estimator used for the R=3 leaf count.
 - `zphi_r4_profile.py` — memory-safe rough R=4 profile.
 - `scale_vzome_phi.py` and `fit_vzome_view.py` — presentation helpers.
@@ -45,4 +51,24 @@ Useful entry points:
 
 The helper modules `lib/gosset_polytopes.py` and `lib/zometool_axes.py` are
 ported with these scripts.
+
+From the repository root, run the sweeps and pass the completed bounds for
+each source to the emitter. For example:
+
+```powershell
+foreach ($shape in '1_51', '8_simplex') {
+    foreach ($r in 1..4) {
+        python tools/gosset/sweep_dimension8.py $shape --R $r
+        if ($LASTEXITCODE -ne 0) { throw "Sweep failed for $shape at R=$r" }
+    }
+    $inputs = 1..4 | ForEach-Object {
+        "ongoing_work/dimension8/column_sweep_${shape}_R$_.json"
+    }
+    python tools/gosset/emit_dimension8.py @inputs
+}
+```
+
+The emitter retains the lowest-bound representative for each model and uses
+signature-based filenames. For batch previews, export `<model>.shapes.json`
+beside each `<model>.vZome` after checking the fitted camera.
 

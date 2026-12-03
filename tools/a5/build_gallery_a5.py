@@ -235,27 +235,31 @@ def emit(points, edge_list, classes, out_path):
 
 
 def symmetry_order(points_num):
+    return len(symmetry_operations(points_num))
+
+
+def symmetry_operations(points_num):
     P = np.asarray(points_num, dtype=float)
     P = P - P.mean(axis=0)
     norms = np.linalg.norm(P, axis=1)
     idx = [i for i in np.argsort(-norms) if norms[i] > 1e-6]
     if len(idx) < 3:
-        return 0
+        return []
     keyset = {tuple(np.round(p, 6)) for p in P}
     a0 = P[idx[0]]
     a1 = next((P[i] for i in idx[1:] if np.linalg.norm(np.cross(a0, P[i])) > 1e-6), None)
     if a1 is None:
-        return 0
+        return []
     a2 = next(
         (P[i] for i in idx[1:] if abs(np.linalg.det(np.array([a0, a1, P[i]]))) > 1e-6),
         None,
     )
     if a2 is None:
-        return 0
+        return []
     A = np.array([a0, a1, a2]).T
     gram_a = A.T @ A
     Ainv = np.linalg.inv(A)
-    count = 0
+    operations = []
     for j0 in idx:
         if abs(norms[j0] - np.linalg.norm(a0)) > 1e-6:
             continue
@@ -271,8 +275,8 @@ def symmetry_order(points_num):
                 if np.max(np.abs(R @ R.T - np.eye(3))) > 1e-6:
                     continue
                 if all(tuple(np.round(R @ p, 6)) in keyset for p in P):
-                    count += 1
-    return count
+                    operations.append(R)
+    return operations
 
 
 def main():

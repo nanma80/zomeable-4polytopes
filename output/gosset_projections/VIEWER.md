@@ -21,11 +21,14 @@ This page used to contain all embedded viewers.  It is now an index so bookmarke
 | `2_31` | 5 | [3D viewer ->](2_31.md) |
 | `1_32` | 5 | [3D viewer ->](1_32.md) |
 | 8-orthoplex (`5_11`) | 18 | [page 1 ->](5_11.md) / [page 2 ->](5_11_page2.md) |
+| 8-demicube (`1_51`) | 32 | [3D viewer ->](1_51.md) |
 | `4_21` | 3 | [3D viewer ->](4_21.md) |
 | `2_41` | 3 | [3D viewer ->](2_41.md) |
 | `1_42` | 3 | [3D viewer ->](1_42.md) |
 | 9-orthoplex (`6_11`) | 8 | [page 1 ->](6_11.md) / [page 2 ->](6_11_page2.md) |
 | 10-orthoplex (`7_11`) | 9 | [page 1 ->](7_11.md) / [page 2 ->](7_11_page2.md) |
 | 10-demicube (`1_71`) | 15 | [page 1 ->](1_71.md) / [page 2 ->](1_71_page2.md) |
+
+See the [simplex catalogue](../../docs/CATEGORY_A5_PROJECTIONS.md#regular-8-simplex-a8) for the regular 8-simplex.
 
 See [`README.md`](README.md) for the file list and [`../../docs/GOSSET_PROJECTIONS.md`](../../docs/GOSSET_PROJECTIONS.md) for methodology.

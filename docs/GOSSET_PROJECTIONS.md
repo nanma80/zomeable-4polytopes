@@ -4,7 +4,7 @@ This page records the method used for the related
 [`output/gosset_projections/`](../output/gosset_projections/) collection.
 
 The models are not 4-polytopes.  They are strict orthographic zomeable
-projections of Gosset-family and adjacent D/E root polytopes:
+projections of Gosset-family polytopes and related root-system polytopes:
 
 | Polytope | Natural dimension | Models |
 |---|---:|---:|
@@ -20,7 +20,8 @@ projections of Gosset-family and adjacent D/E root polytopes:
 | `3_21` | 7 | 5 |
 | `2_31` | 7 | 5 |
 | `1_32` | 7 | 5 |
-| 8-orthoplex (`5_11`) | 8 | 18 (R=3 confirmed) |
+| 8-orthoplex (`5_11`) | 8 | 18 |
+| 8-demicube (`1_51`) | 8 | 32 |
 | `4_21` | 8 | 3 |
 | `2_41` | 8 | 3 |
 | `1_42` | 8 | 3 |
@@ -37,6 +38,48 @@ Gosset-polytope models:
 
 The sweep documented here was run from scratch, but this page should be cited
 as earlier public work on the Gosset-polytope subject in vZome.
+
+## 8-demicube and 8-simplex
+
+The standalone [dimension-eight sweep](../tools/gosset/sweep_dimension8.py)
+uses the same golden-field coefficient bound as the other raw-column sweeps.
+For the 8-demicube the source has 128 vertices and 1,792 edges. The D8
+constraints are `c_i +/- c_j` on a Zome axis or zero, with
+`sum(c_i c_i^T) = lambda I`. The search can sort the columns and choose one
+representative per column sign. It then projects both parity classes for
+each isotropic tuple, before deduplication.
+
+The 8-demicube yielded 18 models at R=1 and 32 at R=2. R=3 and R=4
+returned the same 32 signatures as R=2. The R=4 sweep also projected each
+qualifying tuple onto the 8-orthoplex vertices and recovered exactly the
+18 catalogue signatures. The [R=4 data](../ongoing_work/dimension8/column_sweep_1_51_R4.json)
+records both sets. The D8 sweep builds a compatibility graph for each first
+column and checks edge directions with an exact golden-field lookup.
+All 32 demicube models have a common scale for standard or doubled struts
+within each model.
+
+For the 8-simplex, the source has nine vertices and 36 edges. Following the
+[A5 method](A5_PROJECTIONS.md), the search fixes one column at zero, checks
+all differences against the Zome axes, and requires
+`9 sum(c_i c_i^T) - s s^T = lambda I`, where `s = sum(c_i)`.
+It visits maximal compatible supports of rank three and enumerates
+multisets within them so that coincident projected vertices contribute their
+full multiplicity to the covariance. Both Gram tests use exact coefficients.
+
+The 8-simplex yielded 38 models at R=1 and 42 at R=2. R=3 and the
+[exact-axis R=4 sweep](../ongoing_work/dimension8/column_sweep_8_simplex_R4.json)
+returned the same 42 signatures as R=2. Of these, 41 have a common scale for standard or
+doubled struts. The five-ball model `8_simplex_N5_c742ca973dab2660` meets
+the direction criterion and is listed as direction-zomeable.
+
+The two searches deduplicate using the normalized pair-distance spectrum of
+the distinct balls together with the spectrum of projected edge lengths.
+The [emitter](../tools/gosset/emit_dimension8.py) verifies each edge direction
+in exact arithmetic, tests for a common scale using the repository's
+standard and doubled strut lengths, and fits the initial viewer camera.
+Per-model manifests record the first bound, symmetry order of the ball
+cloud, and strut audit. The raw sweep results live in
+[`ongoing_work/dimension8/`](../ongoing_work/dimension8/).
 
 ## Raw-column sweep
 
@@ -88,7 +131,7 @@ constraints and strict orthographicity:
 | 7-orthoplex (`4_11`), R=1 | 9.4 s | 4,157,641 | 5 models |
 | 7-orthoplex (`4_11`), R=2 | 190.1 s | 53,115,083 | same 5 models |
 | 8-orthoplex (`5_11`), R=1 | 31.5 s | 12,101,671 | 11 models |
-| 8-orthoplex (`5_11`), R=2 | 11.3 min | 190,459,868 | 18 models; R=3 still running |
+| 8-orthoplex (`5_11`), R=2 | 11.3 min | 190,459,868 | 18 models |
 | 9-orthoplex (`6_11`), R=1 | 77.7 s | 33,820,471 | 8 models |
 | 9-orthoplex (`6_11`), R=2 | 36.7 min | 648,460,652 | same 8 models |
 | 10-orthoplex (`7_11`), R=1 | 222.3 s | 90,870,809 | 9 models |

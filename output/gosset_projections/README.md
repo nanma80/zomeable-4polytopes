@@ -2,12 +2,12 @@
 
 This folder is a related collection in this repository, not a 4-polytope
 category.  The models are strict orthographic 3D projections of the
-Gosset-family and adjacent D/E root polytopes: 5-, 6-, 7-, 8-, 9-, and
-10-orthoplexes; 5-, 6-, 7-, and 10-demicubes; rectified 5-orthoplex
+Gosset-family polytopes and related root-system polytopes: 5-, 6-, 7-, 8-, 9-, and
+10-orthoplexes; 5-, 6-, 7-, 8-, and 10-demicubes; rectified 5-orthoplex
 (`t1 2_11`); E6 root polytope (`1_22`); `2_21`, `3_21`, `2_31`,
 `1_32`, `4_21`, `2_41`, and `1_42`.
 
-The 113 `.vZome` files are organized in per-source subfolders for
+The 145 Gosset `.vZome` files are organized in per-source subfolders for
 sharing and spot checking.  "Balls" counts distinct 3D ball positions in the projected vZome
 model; some vertices of the original source polytope may coincide in 3D.
 
@@ -16,6 +16,10 @@ Open the viewer index here:
 - [`VIEWER.md`](VIEWER.md)
 
 ## Models
+
+The [8-demicube manifest](1_51/manifest.json) lists its files, ball counts,
+symmetry groups, first search bounds, and buildability audits. The
+[regular 8-simplex](../../docs/CATEGORY_A5_PROJECTIONS.md#regular-8-simplex-a8) uses this folder for its viewer assets and appears in the simplex catalogue.
 
 | File | Source polytope | Balls | Symmetry |
 |---:|---|---:|---|
@@ -144,8 +148,9 @@ and the per-source manifests.
 ## Provenance
 
 These models were found by raw-column `Z[phi]^3` sweeps and exact
-post-processing audits.  For the 8-orthoplex (`5_11`), R=3 matched the R=2
-set exactly with the 18 models listed here.  For the 9-orthoplex (`6_11`), R=2 confirmed all 8 R=1 models and
+post-processing audits. The shared D8 sweep through R=4 reproduced the
+18 8-orthoplex (`5_11`) and 32 8-demicube (`1_51`) models. For the
+9-orthoplex (`6_11`), R=2 confirmed all 8 R=1 models and
 found no new signatures.  For the 10-orthoplex (`7_11`), R=2 also matched R=1
 with the same nine models.  The 10-demicube (`1_71`) R=2 check likewise
 matched R=1 for its 13 direct even-coset models, with C3i and H3 variant pairs

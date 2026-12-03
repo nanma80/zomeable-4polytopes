@@ -3,7 +3,7 @@
 This is a related non-4D collection hosted in the same repository for
 convenience and shared tooling.  These models are not part of the 4-polytope
 category taxonomy; they are strict orthographic zomeable projections of
-Gosset-family and adjacent D/E root polytopes.
+Gosset-family polytopes and related root-system polytopes.
 
 | Source polytope | Source symmetry group | Natural dimension | Zomeable projections | Viewer |
 |---|---|---:|---:|---|
@@ -20,6 +20,7 @@ Gosset-family and adjacent D/E root polytopes.
 | `2_31` | E7 | 7 | 5 | [3D viewer ->](https://nanma80.github.io/zomeable-4polytopes/output/gosset_projections/2_31.html) |
 | `1_32` | E7 | 7 | 5 | [3D viewer ->](https://nanma80.github.io/zomeable-4polytopes/output/gosset_projections/1_32.html) |
 | 8-orthoplex (`5_11`) | D8 | 8 | 18 | [page 1 ->](https://nanma80.github.io/zomeable-4polytopes/output/gosset_projections/5_11.html) / [page 2 ->](https://nanma80.github.io/zomeable-4polytopes/output/gosset_projections/5_11_page2.html) |
+| 8-demicube (`1_51`) | D8 | 8 | 32 | [3D viewer ->](https://nanma80.github.io/zomeable-4polytopes/output/gosset_projections/1_51.html) |
 | `4_21` | E8 | 8 | 3 | [3D viewer ->](https://nanma80.github.io/zomeable-4polytopes/output/gosset_projections/4_21.html) |
 | `2_41` | E8 | 8 | 3 | [3D viewer ->](https://nanma80.github.io/zomeable-4polytopes/output/gosset_projections/2_41.html) |
 | `1_42` | E8 | 8 | 3 | [3D viewer ->](https://nanma80.github.io/zomeable-4polytopes/output/gosset_projections/1_42.html) |
@@ -27,9 +28,11 @@ Gosset-family and adjacent D/E root polytopes.
 | 10-orthoplex (`7_11`) | D10 | 10 | 9 | [page 1 ->](https://nanma80.github.io/zomeable-4polytopes/output/gosset_projections/7_11.html) / [page 2 ->](https://nanma80.github.io/zomeable-4polytopes/output/gosset_projections/7_11_page2.html) |
 | 10-demicube (`1_71`) | D10 | 10 | 15 | [page 1 ->](https://nanma80.github.io/zomeable-4polytopes/output/gosset_projections/1_71.html) / [page 2 ->](https://nanma80.github.io/zomeable-4polytopes/output/gosset_projections/1_71_page2.html) |
 
-All 113 labelled models are available in this folder tree:
+All 145 models are available in this folder tree:
 
 - [`output/gosset_projections/`](../output/gosset_projections/)
+
+See the [simplex catalogue](CATEGORY_A5_PROJECTIONS.md) for the 5-simplex family and regular 8-simplex.
 
 The ball counts on the viewer page count distinct 3D ball positions after
 projection, not vertices of the original higher-dimensional source polytope.
