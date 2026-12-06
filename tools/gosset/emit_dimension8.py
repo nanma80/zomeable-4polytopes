@@ -1,4 +1,4 @@
-"""Audit and emit the bounded 8-dimensional projection collections."""
+"""Audit and emit the regular simplex and 8-demicube projection collections."""
 import argparse
 from collections import Counter
 from fractions import Fraction
@@ -17,7 +17,10 @@ from emit_demicube_sweep_vzomes import (
 from emit_vzome import STRUT_LOOKUP
 from fit_vzome_view import VIEW_RE, bounds, parse_point, view_block
 
-TITLES = {"1_51": "8-demicube (1_51)", "8_simplex": "8-simplex (A8)"}
+TITLES = {
+    "1_51": "8-demicube (1_51)",
+    **{f"{n}_simplex": f"{n}-simplex (A{n})" for n in (6, 7, 8)},
+}
 DOUBLE = GF(2)
 
 
@@ -82,8 +85,8 @@ def model_geometry(shape, columns):
         exact = tuple(tuple(pair) for pair in column)
         gram = col.gram_add(gram, col.outer_gram(exact))
         total = col.vadd(total, exact)
-    if shape == "8_simplex":
-        gram = a5.gram_sub(a5.gram_scale_int(gram, 9), col.outer_gram(total))
+    if shape != "1_51":
+        gram = a5.gram_sub(a5.gram_scale_int(gram, len(vertices)), col.outer_gram(total))
     if not col.gram_is_orthographic(gram):
         raise ValueError("Non-isotropic columns in sweep output")
 
@@ -174,9 +177,11 @@ def scale_and_audit(points, edges):
 
 def viewer_pages(shape, records, root):
     title = TITLES[shape]
+    dimension = shape.split("_", 1)[0]
     back_link = (
-        "[Back to simplex orthographic projections](../../docs/CATEGORY_A5_PROJECTIONS.md#regular-8-simplex-a8)"
-        if shape == "8_simplex" else "[Back to Gosset projections index](VIEWER.md)"
+        "[Back to simplex orthographic projections]"
+        f"(../../docs/CATEGORY_A5_PROJECTIONS.md#regular-{dimension}-simplex-a{dimension})"
+        if shape.endswith("_simplex") else "[Back to Gosset projections index](VIEWER.md)"
     )
     base = "https://nanma80.github.io/zomeable-4polytopes/output/gosset_projections"
     template = (root / "1_41.md").read_text(encoding="utf-8")
@@ -188,7 +193,7 @@ def viewer_pages(shape, records, root):
         nav = " · ".join(
             f"**Page {j+1}**" if j == i else f"[Page {j+1}]({other}.md)"
             for j, other in enumerate(slugs)
-        )
+        ) if len(pages) > 1 else ""
         lines = [
             f"# {title} - interactive 3D viewer", "",
             f"**[Open this page on GitHub Pages]({base}/{slug}.html)**", "",
@@ -205,11 +210,11 @@ def viewer_pages(shape, records, root):
                 '<figure class="vzome-card">',
                 f' <vzome-viewer src="{path}" progress="true"></vzome-viewer>',
                 f' <figcaption>{title} {group}-symmetric projection - '
-                f'{record["balls"]} balls{record.get("variant", "")}'
-                f'{"" if record["fully_buildable"] else " (direction-zomeable)"}</figcaption>',
+                f'{record["balls"]} balls{record.get("variant", "")}</figcaption>',
                 '</figure>', "",
             ])
-        lines.extend([nav, ""])
+        if nav:
+            lines.extend([nav, ""])
         (root / f"{slug}.md").write_text("\n".join(lines), encoding="utf-8")
 
 
@@ -237,8 +242,8 @@ def emit(inputs, root):
         xyz = np.asarray([parse_point(pt_str(p)) for p in points])
         _, _, center, radius_3d, _ = bounds(xyz)
         # The web viewer derives its narrower frustum from distance alone.
-        # At six radii, the demicube has room even as it rotates.
-        margin = 3.0 if shape == "1_51" else 1.25
+        # At six radii, the newer galleries have room even as the model rotates.
+        margin = 1.25 if shape == "8_simplex" else 3.0
         block = view_block(center, radius_3d, margin)
         path.write_text(VIEW_RE.sub("\n" + block, text, count=1), encoding="utf-8")
         parsed = ET.parse(path)
@@ -262,7 +267,7 @@ def emit(inputs, root):
     manifest = {"polytope": shape, "completed_bounds": completed_bounds, "models": records}
     (out / "manifest.json").write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
     viewer_pages(shape, records, root)
-    print(f"{shape}: {len(records)} models, {sum(r['fully_buildable'] for r in records)} buildable")
+    print(f"{shape}: {len(records)} models")
 
 
 def main():

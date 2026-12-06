@@ -55,8 +55,6 @@ qualifying tuple onto the 8-orthoplex vertices and recovered exactly the
 18 catalogue signatures. The [R=4 data](../ongoing_work/dimension8/column_sweep_1_51_R4.json)
 records both sets. The D8 sweep builds a compatibility graph for each first
 column and checks edge directions with an exact golden-field lookup.
-All 32 demicube models have a common scale for standard or doubled struts
-within each model.
 
 For the 8-simplex, the source has nine vertices and 36 edges. Following the
 [A5 method](A5_PROJECTIONS.md), the search fixes one column at zero, checks
@@ -68,17 +66,21 @@ full multiplicity to the covariance. Both Gram tests use exact coefficients.
 
 The 8-simplex yielded 38 models at R=1 and 42 at R=2. R=3 and the
 [exact-axis R=4 sweep](../ongoing_work/dimension8/column_sweep_8_simplex_R4.json)
-returned the same 42 signatures as R=2. Of these, 41 have a common scale for standard or
-doubled struts. The five-ball model `8_simplex_N5_c742ca973dab2660` meets
-the direction criterion and is listed as direction-zomeable.
+returned the same 42 signatures as R=2.
+
+The same simplex sweep uses seven columns for A6 and eight for A7, with
+the vertex count as the coefficient of `sum(c_i c_i^T)` in the centered Gram
+test. The 6-simplex yielded 2 models at R=1 and 3 at R=2. The 7-simplex
+yielded 15 at R=1 and 18 at R=2. For both, R=3 and R=4 reproduced the R=2
+signature sets. The [A6 and A7 sweep data](../ongoing_work/simplex_6_7/)
+record the representative columns.
 
 The two searches deduplicate using the normalized pair-distance spectrum of
 the distinct balls together with the spectrum of projected edge lengths.
 The [emitter](../tools/gosset/emit_dimension8.py) verifies each edge direction
-in exact arithmetic, tests for a common scale using the repository's
-standard and doubled strut lengths, and fits the initial viewer camera.
-Per-model manifests record the first bound, symmetry order of the ball
-cloud, and strut audit. The raw sweep results live in
+in exact arithmetic and fits the initial viewer camera. Per-model manifests
+record the first bound and point-group symmetry of the ball cloud. The raw
+sweep results live in
 [`ongoing_work/dimension8/`](../ongoing_work/dimension8/).
 
 ## Raw-column sweep

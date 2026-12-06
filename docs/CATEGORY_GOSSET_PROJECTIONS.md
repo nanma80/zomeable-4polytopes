@@ -32,7 +32,7 @@ All 145 models are available in this folder tree:
 
 - [`output/gosset_projections/`](../output/gosset_projections/)
 
-See the [simplex catalogue](CATEGORY_A5_PROJECTIONS.md) for the 5-simplex family and regular 8-simplex.
+See the [simplex catalogue](CATEGORY_A5_PROJECTIONS.md) for the 5-simplex family and regular 6-, 7-, and 8-simplices.
 
 The ball counts on the viewer page count distinct 3D ball positions after
 projection, not vertices of the original higher-dimensional source polytope.

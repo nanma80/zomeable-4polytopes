@@ -1,0 +1,530 @@
+{
+  "polytope": "7_simplex",
+  "completed_bounds": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "models": [
+    {
+      "signature": "N4_9bbf150ead03cb2b",
+      "file": "7_simplex_N4_9bbf150ead03cb2b.vZome",
+      "first_R": 1,
+      "balls": 4,
+      "visible_edges": 6,
+      "collapsed_source_edges": 4,
+      "source_edges": 28,
+      "symmetry_order": 24,
+      "point_group": "Td",
+      "fully_buildable": true,
+      "physical_scale": [
+        "2",
+        "2"
+      ],
+      "standard_struts": {
+        "G2": 6
+      },
+      "doubled_standard_struts": {},
+      "direction_counts": {
+        "G": 6
+      },
+      "nonstandard_struts": 0
+    },
+    {
+      "signature": "N5_64e7f78e85773b55",
+      "file": "7_simplex_N5_64e7f78e85773b55.vZome",
+      "first_R": 1,
+      "balls": 5,
+      "visible_edges": 10,
+      "collapsed_source_edges": 3,
+      "source_edges": 28,
+      "symmetry_order": 4,
+      "point_group": "C2v",
+      "fully_buildable": true,
+      "physical_scale": [
+        "4",
+        "6"
+      ],
+      "standard_struts": {
+        "B2": 2,
+        "G2": 5
+      },
+      "doubled_standard_struts": {
+        "B2": 1,
+        "Y2": 2
+      },
+      "direction_counts": {
+        "B": 3,
+        "G": 5,
+        "Y": 2
+      },
+      "nonstandard_struts": 0
+    },
+    {
+      "signature": "N5_6a904de4e22350de",
+      "file": "7_simplex_N5_6a904de4e22350de.vZome",
+      "first_R": 1,
+      "balls": 5,
+      "visible_edges": 10,
+      "collapsed_source_edges": 6,
+      "source_edges": 28,
+      "symmetry_order": 8,
+      "point_group": "C4v",
+      "fully_buildable": true,
+      "physical_scale": [
+        "2",
+        "2"
+      ],
+      "standard_struts": {
+        "G2": 8
+      },
+      "doubled_standard_struts": {
+        "B2": 2
+      },
+      "direction_counts": {
+        "B": 2,
+        "G": 8
+      },
+      "nonstandard_struts": 0
+    },
+    {
+      "signature": "N5_c742ca973dab2660",
+      "file": "7_simplex_N5_c742ca973dab2660.vZome",
+      "first_R": 2,
+      "balls": 5,
+      "visible_edges": 10,
+      "collapsed_source_edges": 4,
+      "source_edges": 28,
+      "symmetry_order": 6,
+      "point_group": "C3v",
+      "fully_buildable": false,
+      "physical_scale": [
+        "1",
+        "2"
+      ],
+      "standard_struts": {
+        "G2": 3,
+        "Y2": 1
+      },
+      "doubled_standard_struts": {},
+      "direction_counts": {
+        "B": 3,
+        "G": 3,
+        "Y": 4
+      },
+      "nonstandard_struts": 6,
+      "variant": ", variant a"
+    },
+    {
+      "signature": "N5_dc6bda8b036173ff",
+      "file": "7_simplex_N5_dc6bda8b036173ff.vZome",
+      "first_R": 1,
+      "balls": 5,
+      "visible_edges": 10,
+      "collapsed_source_edges": 6,
+      "source_edges": 28,
+      "symmetry_order": 24,
+      "point_group": "Td",
+      "fully_buildable": true,
+      "physical_scale": [
+        "1",
+        "2"
+      ],
+      "standard_struts": {
+        "G2": 6,
+        "Y2": 4
+      },
+      "doubled_standard_struts": {},
+      "direction_counts": {
+        "G": 6,
+        "Y": 4
+      },
+      "nonstandard_struts": 0
+    },
+    {
+      "signature": "N5_df317c6beaa803c1",
+      "file": "7_simplex_N5_df317c6beaa803c1.vZome",
+      "first_R": 1,
+      "balls": 5,
+      "visible_edges": 10,
+      "collapsed_source_edges": 4,
+      "source_edges": 28,
+      "symmetry_order": 6,
+      "point_group": "C3v",
+      "fully_buildable": true,
+      "physical_scale": [
+        "1",
+        "2"
+      ],
+      "standard_struts": {
+        "B2": 3,
+        "G2": 3,
+        "Y2": 4
+      },
+      "doubled_standard_struts": {},
+      "direction_counts": {
+        "B": 3,
+        "G": 3,
+        "Y": 4
+      },
+      "nonstandard_struts": 0,
+      "variant": ", variant b"
+    },
+    {
+      "signature": "N6_6224dd5891264bbe",
+      "file": "7_simplex_N6_6224dd5891264bbe.vZome",
+      "first_R": 1,
+      "balls": 6,
+      "visible_edges": 15,
+      "collapsed_source_edges": 2,
+      "source_edges": 28,
+      "symmetry_order": 16,
+      "point_group": "D4h",
+      "fully_buildable": true,
+      "physical_scale": [
+        "1",
+        "2"
+      ],
+      "standard_struts": {
+        "B2": 5,
+        "G2": 2,
+        "Y2": 8
+      },
+      "doubled_standard_struts": {},
+      "direction_counts": {
+        "B": 5,
+        "G": 2,
+        "Y": 8
+      },
+      "nonstandard_struts": 0
+    },
+    {
+      "signature": "N6_a5925869a60cef9c",
+      "file": "7_simplex_N6_a5925869a60cef9c.vZome",
+      "first_R": 1,
+      "balls": 6,
+      "visible_edges": 15,
+      "collapsed_source_edges": 2,
+      "source_edges": 28,
+      "symmetry_order": 8,
+      "point_group": "D2d",
+      "fully_buildable": true,
+      "physical_scale": [
+        "4",
+        "6"
+      ],
+      "standard_struts": {
+        "B2": 5,
+        "G2": 4
+      },
+      "doubled_standard_struts": {
+        "B2": 2,
+        "Y2": 4
+      },
+      "direction_counts": {
+        "B": 7,
+        "G": 4,
+        "Y": 4
+      },
+      "nonstandard_struts": 0
+    },
+    {
+      "signature": "N7_0393cc719bcd7e63",
+      "file": "7_simplex_N7_0393cc719bcd7e63.vZome",
+      "first_R": 1,
+      "balls": 7,
+      "visible_edges": 21,
+      "collapsed_source_edges": 1,
+      "source_edges": 28,
+      "symmetry_order": 10,
+      "point_group": "C5v",
+      "fully_buildable": true,
+      "physical_scale": [
+        "3",
+        "5"
+      ],
+      "standard_struts": {
+        "B3": 10,
+        "B4": 5,
+        "R2": 1,
+        "Y4": 5
+      },
+      "doubled_standard_struts": {},
+      "direction_counts": {
+        "B": 15,
+        "R": 1,
+        "Y": 5
+      },
+      "nonstandard_struts": 0,
+      "variant": ", variant a"
+    },
+    {
+      "signature": "N7_1bcf003fef91cff5",
+      "file": "7_simplex_N7_1bcf003fef91cff5.vZome",
+      "first_R": 1,
+      "balls": 7,
+      "visible_edges": 21,
+      "collapsed_source_edges": 1,
+      "source_edges": 28,
+      "symmetry_order": 48,
+      "point_group": "B3",
+      "fully_buildable": true,
+      "physical_scale": [
+        "1",
+        "2"
+      ],
+      "standard_struts": {
+        "B2": 6,
+        "G2": 12
+      },
+      "doubled_standard_struts": {
+        "B2": 3
+      },
+      "direction_counts": {
+        "B": 9,
+        "G": 12
+      },
+      "nonstandard_struts": 0
+    },
+    {
+      "signature": "N7_968cfba6a7dc86ae",
+      "file": "7_simplex_N7_968cfba6a7dc86ae.vZome",
+      "first_R": 2,
+      "balls": 7,
+      "visible_edges": 21,
+      "collapsed_source_edges": 1,
+      "source_edges": 28,
+      "symmetry_order": 6,
+      "point_group": "C3v",
+      "fully_buildable": true,
+      "physical_scale": [
+        "2",
+        "3"
+      ],
+      "standard_struts": {
+        "B2": 3,
+        "B3": 3,
+        "B4": 3,
+        "G3": 12
+      },
+      "doubled_standard_struts": {},
+      "direction_counts": {
+        "B": 9,
+        "G": 12
+      },
+      "nonstandard_struts": 0,
+      "variant": ", variant a"
+    },
+    {
+      "signature": "N7_a7e317bd5a6138e3",
+      "file": "7_simplex_N7_a7e317bd5a6138e3.vZome",
+      "first_R": 1,
+      "balls": 7,
+      "visible_edges": 21,
+      "collapsed_source_edges": 1,
+      "source_edges": 28,
+      "symmetry_order": 10,
+      "point_group": "C5v",
+      "fully_buildable": true,
+      "physical_scale": [
+        "2",
+        "3"
+      ],
+      "standard_struts": {
+        "B2": 5,
+        "B3": 10,
+        "R3": 1,
+        "Y2": 5
+      },
+      "doubled_standard_struts": {},
+      "direction_counts": {
+        "B": 15,
+        "R": 1,
+        "Y": 5
+      },
+      "nonstandard_struts": 0,
+      "variant": ", variant b"
+    },
+    {
+      "signature": "N7_e7608b42c7e6574f",
+      "file": "7_simplex_N7_e7608b42c7e6574f.vZome",
+      "first_R": 1,
+      "balls": 7,
+      "visible_edges": 21,
+      "collapsed_source_edges": 1,
+      "source_edges": 28,
+      "symmetry_order": 6,
+      "point_group": "C3v",
+      "fully_buildable": true,
+      "physical_scale": [
+        "3",
+        "5"
+      ],
+      "standard_struts": {
+        "B3": 6,
+        "B4": 9,
+        "R2": 3,
+        "Y4": 3
+      },
+      "doubled_standard_struts": {},
+      "direction_counts": {
+        "B": 15,
+        "R": 3,
+        "Y": 3
+      },
+      "nonstandard_struts": 0,
+      "variant": ", variant b"
+    },
+    {
+      "signature": "N7_e880a984eaaf58b8",
+      "file": "7_simplex_N7_e880a984eaaf58b8.vZome",
+      "first_R": 1,
+      "balls": 7,
+      "visible_edges": 21,
+      "collapsed_source_edges": 1,
+      "source_edges": 28,
+      "symmetry_order": 6,
+      "point_group": "C3v",
+      "fully_buildable": true,
+      "physical_scale": [
+        "2",
+        "3"
+      ],
+      "standard_struts": {
+        "B2": 9,
+        "B3": 6,
+        "R3": 3,
+        "Y2": 3
+      },
+      "doubled_standard_struts": {},
+      "direction_counts": {
+        "B": 15,
+        "R": 3,
+        "Y": 3
+      },
+      "nonstandard_struts": 0,
+      "variant": ", variant c"
+    },
+    {
+      "signature": "N8_1cfd2cc47644794b",
+      "file": "7_simplex_N8_1cfd2cc47644794b.vZome",
+      "first_R": 2,
+      "balls": 8,
+      "visible_edges": 28,
+      "collapsed_source_edges": 0,
+      "source_edges": 28,
+      "symmetry_order": 6,
+      "point_group": "D3",
+      "fully_buildable": true,
+      "physical_scale": [
+        "2",
+        "3"
+      ],
+      "standard_struts": {
+        "B2": 3,
+        "B3": 6,
+        "B4": 3,
+        "G3": 15
+      },
+      "doubled_standard_struts": {
+        "Y3": 1
+      },
+      "direction_counts": {
+        "B": 12,
+        "G": 15,
+        "Y": 1
+      },
+      "nonstandard_struts": 0
+    },
+    {
+      "signature": "N8_34fd3323e643c182",
+      "file": "7_simplex_N8_34fd3323e643c182.vZome",
+      "first_R": 1,
+      "balls": 8,
+      "visible_edges": 28,
+      "collapsed_source_edges": 0,
+      "source_edges": 28,
+      "symmetry_order": 6,
+      "point_group": "C3v",
+      "fully_buildable": true,
+      "physical_scale": [
+        "2",
+        "3"
+      ],
+      "standard_struts": {
+        "B2": 6,
+        "B3": 6,
+        "R3": 6,
+        "Y2": 10
+      },
+      "doubled_standard_struts": {},
+      "direction_counts": {
+        "B": 12,
+        "R": 6,
+        "Y": 10
+      },
+      "nonstandard_struts": 0,
+      "variant": ", variant a"
+    },
+    {
+      "signature": "N8_750d728a06bf2e18",
+      "file": "7_simplex_N8_750d728a06bf2e18.vZome",
+      "first_R": 1,
+      "balls": 8,
+      "visible_edges": 28,
+      "collapsed_source_edges": 0,
+      "source_edges": 28,
+      "symmetry_order": 48,
+      "point_group": "B3",
+      "fully_buildable": true,
+      "physical_scale": [
+        "2",
+        "2"
+      ],
+      "standard_struts": {
+        "B2": 12,
+        "G2": 12
+      },
+      "doubled_standard_struts": {
+        "Y2": 4
+      },
+      "direction_counts": {
+        "B": 12,
+        "G": 12,
+        "Y": 4
+      },
+      "nonstandard_struts": 0
+    },
+    {
+      "signature": "N8_a58bd3ec25678040",
+      "file": "7_simplex_N8_a58bd3ec25678040.vZome",
+      "first_R": 1,
+      "balls": 8,
+      "visible_edges": 28,
+      "collapsed_source_edges": 0,
+      "source_edges": 28,
+      "symmetry_order": 6,
+      "point_group": "C3v",
+      "fully_buildable": true,
+      "physical_scale": [
+        "3",
+        "5"
+      ],
+      "standard_struts": {
+        "B3": 6,
+        "B4": 6,
+        "R2": 6,
+        "Y4": 10
+      },
+      "doubled_standard_struts": {},
+      "direction_counts": {
+        "B": 12,
+        "R": 6,
+        "Y": 10
+      },
+      "nonstandard_struts": 0,
+      "variant": ", variant b"
+    }
+  ]
+}

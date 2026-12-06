@@ -50,7 +50,7 @@ In the captions, "balls" means distinct 3D ball positions after projection.
 
 <figure class="vzome-card">
  <vzome-viewer src="8_simplex/8_simplex_N5_c742ca973dab2660.vZome" progress="true"></vzome-viewer>
- <figcaption>8-simplex (A8) C3v-symmetric projection - 5 balls, variant b (direction-zomeable)</figcaption>
+ <figcaption>8-simplex (A8) C3v-symmetric projection - 5 balls, variant b</figcaption>
 </figure>
 
 <figure class="vzome-card">

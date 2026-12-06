@@ -53,10 +53,29 @@ struts.
 See [`A5_PROJECTIONS.md`](A5_PROJECTIONS.md) for the sweep method and the
 symmetry/buildability audit.
 
+## Regular 6-simplex (A6)
+
+The regular 6-simplex has 3 distinct projections.
+
+[Page 1](../output/gosset_projections/6_simplex.html)
+
+See the [sweep methodology](GOSSET_PROJECTIONS.md#8-demicube-and-8-simplex)
+and [model manifest](../output/gosset_projections/6_simplex/manifest.json).
+
+## Regular 7-simplex (A7)
+
+The regular 7-simplex has 18 distinct projections.
+
+[Page 1](../output/gosset_projections/7_simplex.html) ·
+[Page 2](../output/gosset_projections/7_simplex_page2.html) ·
+[Page 3](../output/gosset_projections/7_simplex_page3.html)
+
+See the [sweep methodology](GOSSET_PROJECTIONS.md#8-demicube-and-8-simplex)
+and [model manifest](../output/gosset_projections/7_simplex/manifest.json).
+
 ## Regular 8-simplex (A8)
 
-The regular 8-simplex has 42 distinct projections in the catalogue. Of these,
-41 pass the standard or doubled strut audit, and one is direction-zomeable.
+The regular 8-simplex has 42 distinct projections.
 
 [Page 1](../output/gosset_projections/8_simplex.html) ·
 [Page 2](../output/gosset_projections/8_simplex_page2.html) ·

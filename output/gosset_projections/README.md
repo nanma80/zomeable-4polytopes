@@ -18,7 +18,7 @@ Open the viewer index here:
 ## Models
 
 The [8-demicube manifest](1_51/manifest.json) lists its files, ball counts,
-symmetry groups, first search bounds, and buildability audits. The
+symmetry groups and first search bounds. The
 [regular 8-simplex](../../docs/CATEGORY_A5_PROJECTIONS.md#regular-8-simplex-a8) uses this folder for its viewer assets and appears in the simplex catalogue.
 
 | File | Source polytope | Balls | Symmetry |

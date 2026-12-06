@@ -1,0 +1,92 @@
+{
+  "polytope": "6_simplex",
+  "completed_bounds": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "models": [
+    {
+      "signature": "N5_c742ca973dab2660",
+      "file": "6_simplex_N5_c742ca973dab2660.vZome",
+      "first_R": 2,
+      "balls": 5,
+      "visible_edges": 10,
+      "collapsed_source_edges": 2,
+      "source_edges": 21,
+      "symmetry_order": 6,
+      "point_group": "C3v",
+      "fully_buildable": false,
+      "physical_scale": [
+        "1",
+        "2"
+      ],
+      "standard_struts": {
+        "G2": 3,
+        "Y2": 1
+      },
+      "doubled_standard_struts": {},
+      "direction_counts": {
+        "B": 3,
+        "G": 3,
+        "Y": 4
+      },
+      "nonstandard_struts": 6
+    },
+    {
+      "signature": "N5_dc6bda8b036173ff",
+      "file": "6_simplex_N5_dc6bda8b036173ff.vZome",
+      "first_R": 1,
+      "balls": 5,
+      "visible_edges": 10,
+      "collapsed_source_edges": 3,
+      "source_edges": 21,
+      "symmetry_order": 24,
+      "point_group": "Td",
+      "fully_buildable": true,
+      "physical_scale": [
+        "1",
+        "2"
+      ],
+      "standard_struts": {
+        "G2": 6,
+        "Y2": 4
+      },
+      "doubled_standard_struts": {},
+      "direction_counts": {
+        "G": 6,
+        "Y": 4
+      },
+      "nonstandard_struts": 0
+    },
+    {
+      "signature": "N7_1bcf003fef91cff5",
+      "file": "6_simplex_N7_1bcf003fef91cff5.vZome",
+      "first_R": 1,
+      "balls": 7,
+      "visible_edges": 21,
+      "collapsed_source_edges": 0,
+      "source_edges": 21,
+      "symmetry_order": 48,
+      "point_group": "B3",
+      "fully_buildable": true,
+      "physical_scale": [
+        "1",
+        "2"
+      ],
+      "standard_struts": {
+        "B2": 6,
+        "G2": 12
+      },
+      "doubled_standard_struts": {
+        "B2": 3
+      },
+      "direction_counts": {
+        "B": 9,
+        "G": 12
+      },
+      "nonstandard_struts": 0
+    }
+  ]
+}

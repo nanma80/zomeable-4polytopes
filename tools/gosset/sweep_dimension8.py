@@ -1,4 +1,4 @@
-"""Bounded golden-field column sweeps for the regular 8-demicube and simplex."""
+"""Bounded golden-field column sweeps for the regular simplices and 8-demicube."""
 import argparse
 from collections import Counter, defaultdict
 from functools import lru_cache
@@ -32,7 +32,8 @@ def models_for_shape(shape):
     if shape == "1_51":
         signs = demicube_vertices(8)
         return np.array(signs, dtype=np.int64), demicube_edges(signs)
-    return np.eye(9, dtype=np.int64), list(itertools.combinations(range(9), 2))
+    vertex_count = int(shape.split("_", 1)[0]) + 1
+    return np.eye(vertex_count, dtype=np.int64), list(itertools.combinations(range(vertex_count), 2))
 
 
 def signed_cyclic_images(vector):
@@ -167,11 +168,15 @@ def simplex_supports(columns, cliques):
 
 
 @lru_cache(maxsize=16)
-def simplex_weights(size):
-    """Eight free columns plus the required occurrence of the zero column."""
-    total = math.comb(size + 7, 8)
-    stream = itertools.chain.from_iterable(itertools.combinations_with_replacement(range(size), 8))
-    return np.fromiter(stream, dtype=np.min_scalar_type(size - 1), count=8 * total).reshape(-1, 8)
+def simplex_weights(size, free_columns):
+    """Enumerate the columns besides the required occurrence of the zero column."""
+    total = math.comb(size + free_columns - 1, free_columns)
+    stream = itertools.chain.from_iterable(
+        itertools.combinations_with_replacement(range(size), free_columns)
+    )
+    return np.fromiter(
+        stream, dtype=np.min_scalar_type(size - 1), count=free_columns * total
+    ).reshape(-1, free_columns)
 
 
 def sweep(shape, radius):
@@ -274,8 +279,11 @@ def sweep(shape, radius):
         # Integer matrix products evaluate the same centered Gram equations
         # for many multisets at once. Filter on xx - yy before the full test.
         vectors = np.asarray([columns[i] for i in indices], dtype=np.int64).reshape(-1, 6)
-        constraints = 9 * np.asarray([gram_constraints(grams[i]) for i in indices], dtype=np.int64)
-        combinations = simplex_weights(len(indices))
+        vertex_count = len(vertices)
+        constraints = vertex_count * np.asarray(
+            [gram_constraints(grams[i]) for i in indices], dtype=np.int64
+        )
+        combinations = simplex_weights(len(indices), vertex_count - 1)
         stats["leaves"] += len(combinations)
         for chunk in np.array_split(combinations, max(1, math.ceil(len(combinations) / 100_000))):
             summed = vectors[chunk].sum(axis=1)
@@ -319,7 +327,7 @@ def sweep(shape, radius):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("shape", choices=["1_51", "8_simplex"])
+    parser.add_argument("shape", choices=["1_51", "6_simplex", "7_simplex", "8_simplex"])
     parser.add_argument("--R", type=int, required=True)
     parser.add_argument("--out_dir", type=Path, default=Path("ongoing_work/dimension8"))
     args = parser.parse_args()

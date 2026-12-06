@@ -38,7 +38,8 @@ Useful entry points:
   `.vZome` files.
 - `zphi_full_dedup.py` — full Euclidean point-cloud dedup.
 - `sweep_dimension8.py` — standalone 8-demicube (`1_51`) and regular
-  8-simplex (`8_simplex`) sweeps. Pass the source slug and `--R`.
+  simplex sweeps (`6_simplex`, `7_simplex`, and `8_simplex`). Pass the
+  source slug and `--R`.
   The demicube run also records 8-orthoplex signatures from the shared
   D8 column tuples.
 - `emit_dimension8.py` — audit and emit the models, manifests, and paginated

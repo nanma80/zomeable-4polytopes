@@ -31,7 +31,7 @@ Related non-4D collections:
 | Category | Source polytopes | Models | |
 | -------- | ---------------: | -----: | --- |
 | **Gosset orthographic projections** | 20 | 145 | [**View projections →**](https://nanma80.github.io/zomeable-4polytopes/docs/CATEGORY_GOSSET_PROJECTIONS.html) |
-| **Simplex orthographic projections** *(5-simplex family and regular 8-simplex)* | 20 | 99 | [**View projections →**](https://nanma80.github.io/zomeable-4polytopes/docs/CATEGORY_A5_PROJECTIONS.html) |
+| **Simplex orthographic projections** *(5-simplex family and regular 6-, 7-, and 8-simplices)* | 22 | 120 | [**View projections →**](https://nanma80.github.io/zomeable-4polytopes/docs/CATEGORY_A5_PROJECTIONS.html) |
 | **Approximate 3D polyhedron zomes** *(not projections; curated RGBY approximations)* | 16 | 16 | [**View approximate zomes →**](https://nanma80.github.io/zomeable-4polytopes/docs/APPROXIMATE_ZOMES.html) |
 
 Every category page lists the polytopes in scope and gives one-click access to a **vZome 3D viewer** embedded inline.
